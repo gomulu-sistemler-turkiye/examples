@@ -1,0 +1,40 @@
+name: build-and-test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  host-tests:
+    name: Host tests (${{ matrix.cc }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        cc: [gcc, clang]
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build and run tests
+        run: CC=${{ matrix.cc }} sh ./run_tests.sh
+
+      - name: Build and run tests with AddressSanitizer and UBSan
+        run: >
+          CC=${{ matrix.cc }} OUT=build-san
+          CFLAGS="-std=c11 -O1 -g -Wall -Wextra -Wpedantic -Wconversion -Wshadow -Werror
+          -fsanitize=address,undefined -fno-sanitize-recover=all"
+          sh ./run_tests.sh
+
+  cortex-m:
+    name: Cortex-M0+/M3/M4 build (arm-none-eabi-gcc)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install arm-none-eabi-gcc
+        run: sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi
+
+      - name: Compile for Cortex-M
+        run: |
+          arm-none-eabi-gcc --version | head -n 1
+          sh ./build_cortex_m.sh
