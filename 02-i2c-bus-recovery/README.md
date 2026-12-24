@@ -8,7 +8,7 @@
 
 ## Bu koddaki ayrıntı
 
-Her saat darbesinde SDA, SCL'yi yarım periyot geriden izler:
+Her saat darbesinde SDA, SCL'yi çeyrek periyot geriden izler:
 
 1. **SCL 0:** Önce SCL, sonra SDA 0'a çekilir.
 2. **SCL 1:** SCL 1'e bırakılır, ardından SDA da bırakılır.

@@ -26,7 +26,7 @@ enum i2c_recovery_status {
  * I2C "bus clear" (NXP UM10204, "Bus clear" section). Call it at start-up,
  * before the I2C peripheral is initialised.
  *
- * Gives up to 9 clock pulses. SDA follows SCL half a cycle later, so
+ * Gives up to 9 clock pulses. SDA follows SCL a quarter cycle later, so
  * every pulse ends with a STOP attempt; the function returns as soon as
  * a STOP gets through. At least one pulse is always given, because a
  * slave that is sending a 1 bit leaves SDA high and the bus only looks free.
