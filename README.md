@@ -4,14 +4,14 @@
 
 [Gömülü Sistemler Türkiye](https://www.linkedin.com/company/gomulu-sistemler-turkiye/) LinkedIn sayfasındaki gönderilerin kodları burada. Gönderi görseline kodun yalnızca bir parçası sığıyor; burada tamamı derlenebilir hâlde, çalıştığını gösteren testleriyle birlikte duruyor.
 
-| Gönderi | Klasör | Konu |
-|---|---|---|
-| 21 Aralık 2026 | [02-i2c-bus-recovery](02-i2c-bus-recovery) | I2C hattı kilitlenince "bus clear" |
-| 22 Aralık 2026 | [03-volatile-race](03-volatile-race) | volatile yetmez: kesme ve yarış durumu |
-| 28 Aralık 2026 | [07-watchdog-alive-flags](07-watchdog-alive-flags) | Watchdog'u yalnızca bütün görevler çalışırken beslemek |
-| 30 Aralık 2026 | [09-byte-order](09-byte-order) | Paketleri struct ile değil, bayt bayt yazmak |
-| 5 Ocak 2027 | [12-tick-wraparound](12-tick-wraparound) | 49,7 gün sonra takılan zamanlayıcı |
-| 7 Ocak 2027 | [14-baud-error](14-baud-error) | 16 MHz kristalle 115200 baud hatası |
+| Klasör | Konu |
+|---|---|
+| [02-i2c-bus-recovery](02-i2c-bus-recovery) | I2C hattı kilitlenince "bus clear" |
+| [03-volatile-race](03-volatile-race) | volatile yetmez: kesme ve yarış durumu |
+| [07-watchdog-alive-flags](07-watchdog-alive-flags) | Watchdog'u yalnızca bütün görevler çalışırken beslemek |
+| [09-byte-order](09-byte-order) | Paketleri struct ile değil, bayt bayt yazmak |
+| [12-tick-wraparound](12-tick-wraparound) | 49,7 gün sonra takılan zamanlayıcı |
+| [14-baud-error](14-baud-error) | 16 MHz kristalle 115200 baud hatası |
 
 Mini testlerin kodları, cevapları açıklandıktan sonra eklenir.
 
